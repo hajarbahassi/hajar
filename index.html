@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC AUTO PRESTIGE | Rabat</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;900&family=Playfair+Display:ital@1&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background: #ffffff; color: #1a1a1a; }
+
+        /* Navigation */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 5%; background: rgba(255,255,255,0.95);
+            position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid #eee;
+        }
+        .logo { font-weight: 900; font-size: 1.4rem; text-transform: uppercase; letter-spacing: 1px; }
+        .logo span { color: #ff0000; }
+
+        /* Hero Section Créative */
+        .hero {
+            display: grid; grid-template-columns: 1.2fr 0.8fr; height: 85vh; background: #fdfdfd;
+        }
+        .hero-text { 
+            padding: 10% 8%; display: flex; flex-direction: column; justify-content: center; 
+        }
+        .hero-text h1 { font-size: clamp(3rem, 6vw, 5.5rem); font-weight: 900; line-height: 0.85; margin-bottom: 25px; }
+        .hero-text .cc { color: #e0e0e0; display: block; }
+        .slogan { 
+            font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #ff0000; 
+            margin-bottom: 30px; border-left: 5px solid #000; padding-left: 20px;
+        }
+
+        /* Image principale (Source Web) */
+        .hero-img {
+            background: url('https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=1000') no-repeat center center/cover;
+            clip-path: polygon(10% 0%, 100% 0%, 100% 100%, 0% 100%);
+        }
+
+        /* Galerie de Photos Dynamique */
+        .gallery-title { text-align: center; padding: 60px 0 20px; font-weight: 900; font-size: 2rem; }
+        .showroom { 
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 15px; padding: 20px 5% 80px; 
+        }
+        .photo-card { 
+            height: 450px; border-radius: 15px; overflow: hidden; position: relative;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1); transition: 0.4s;
+        }
+        .photo-card:hover { transform: translateY(-10px); }
+        .photo-card img { width: 100%; height: 100%; object-fit: cover; }
+        
+        /* Overlay Info sur Photo */
+        .photo-overlay {
+            position: absolute; bottom: 0; left: 0; width: 100%; padding: 30px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8)); color: white;
+        }
+
+        /* Section Vente & Rabat */
+        .sales-info {
+            background: #111; color: white; padding: 80px 10%;
+            display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+        }
+        .price-tag { font-size: 3.5rem; font-weight: 900; color: #ff0000; }
+        .location-box { font-size: 1.1rem; border-left: 2px solid #444; padding-left: 30px; }
+
+        /* Footer & Instagram */
+        footer { padding: 60px 5%; text-align: center; }
+        .insta-btn {
+            display: inline-block; padding: 18px 50px; background: #000; color: #fff;
+            text-decoration: none; border-radius: 50px; font-weight: 700; transition: 0.3s;
+        }
+        .insta-btn:hover { background: #ff0000; box-shadow: 0 10px 20px rgba(255,0,0,0.3); }
+
+        /* WhatsApp */
+        .wa-float {
+            position: fixed; bottom: 30px; right: 30px; background: #25d366;
+            width: 65px; height: 65px; border-radius: 50%; display: flex;
+            align-items: center; justify-content: center; color: white;
+            font-size: 32px; text-decoration: none; box-shadow: 0 10px 25px rgba(0,0,0,0.2); z-index: 2000;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">CC <span>AUTO PRESTIGE</span></div>
+        <div style="font-weight: 900; letter-spacing: 2px;">RABAT</div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <p style="text-transform: uppercase; letter-spacing: 4px; color: #888; font-weight: 700; margin-bottom: 10px;">Vente Exclusive</p>
+            <h1>PASSAT <span class="cc">CC</span></h1>
+            <p class="slogan">« Quand l’élégance rencontre la performance »</p>
+            <p style="color: #666; max-width: 450px;">Une silhouette de coupé, le confort d'une berline. Découvrez notre sélection prestige disponible dès maintenant à Rabat.</p>
+        </div>
+        <div class="hero-img"></div>
+    </section>
+
+    <h2 class="gallery-title">SHOWROOM <span>VIRTUEL</span></h2>
+    <div class="showroom">
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1000" alt="Passat Profil">
+            <div class="photo-overlay"><h3>Lignes Aérodynamiques</h3></div>
+        </div>
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?q=80&w=1000" alt="Passat Feux">
+            <div class="photo-overlay"><h3>Signature LED</h3></div>
+        </div>
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1000" alt="Passat Nuit">
+            <div class="photo-overlay"><h3>Élégance Nocturne</h3></div>
+        </div>
+    </div>
+
+    <section class="sales-info">
+        <div>
+            <p style="color: #888;">PRIX DE VENTE À RABAT</p>
+            <div class="price-tag">145.000 MAD</div>
+            <p style="margin-top: 10px;">Modèles 2012 - 2016 | Couleurs : Noir, Gris, Blanc</p>
+        </div>
+        <div class="location-box">
+            <p><i class="fas fa-map-marker-alt" style="color: #ff0000;"></i> Avenue Tadla, Mabella, Rabat</p>
+            <p style="margin-top: 10px; color: #888;">Expertise certifiée par CC Auto Prestige</p>
+        </div>
+    </section>
+
+    <footer>
+        <a href="https://instagram.com/votre_compte" class="insta-btn">
+            <i class="fab fa-instagram"></i> @CCAutoPrestige
+        </a>
+        <p style="margin-top: 40px; font-size: 0.8rem; color: #aaa;">&copy; 2026 CC Auto Prestige Rabat. Tous droits réservés.</p>
+    </footer>
+
+    <a href="https://wa.me/212600000000" class="wa-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
